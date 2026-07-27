@@ -68,7 +68,7 @@ ingress:
     - host: maruthiapi.thetheatrethrills.com
       paths:
         - path: /
-          pathType: prefix
+          pathType: Prefix
   tls: 
   - secretName: maruthitest-tls
     hosts:
