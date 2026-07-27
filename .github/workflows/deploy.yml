@@ -3,14 +3,14 @@ name: Build and Deploy to Amazon EKS
 on:
   push:
     branches:
-      - main
+      - backend
 
 env:
   AWS_REGION: ap-south-1
-  ECR_REPOSITORY: helloworld
+  ECR_REPOSITORY: api
   EKS_CLUSTER_NAME: maruthi-practice
-  HELM_RELEASE: helloworld
-  HELM_CHART_PATH: ./helloworld
+  HELM_RELEASE: api
+  HELM_CHART_PATH: ./helm/api
   NAMESPACE: default
 
 jobs:
