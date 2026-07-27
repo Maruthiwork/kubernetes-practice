@@ -70,7 +70,7 @@ ingress:
         - path: /
           pathType: Prefix
   tls: 
-  - secretName: maruthitest-tls
+  - secretName: api-tls
     hosts:
       - maruthiapi.thetheatrethrills.com
   #  - secretName: chart-example-tls
